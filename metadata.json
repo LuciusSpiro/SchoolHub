@@ -1,0 +1,6 @@
+{
+  "name": "Mathe-Arbeitsblatt Generator",
+  "description": "Ein barrierefreier Generator für Mathe-Arbeitsblätter (Klasse 4) zum schriftlichen Multiplizieren und Dividieren mit Druckfunktion und Lösungsblatt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
